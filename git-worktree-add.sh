@@ -27,8 +27,7 @@ else
 fi
 
 if [ -d "$branch_directory" ]; then
-  cd "$branch_directory" || exit
-  echo "🚧 Wortkree created and you are in it"
+  echo "🚧 Wortkree created"
 else
   echo "💥 Directory branch doesn't exists: ${branch_directory}"
 fi
