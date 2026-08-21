@@ -6,11 +6,25 @@ This repository provides a specialized workflow that sets up a bare Git reposito
 
 ## 🚀 Setup
 
-Clone this repository or copy the scripts to your local machine, and ensure they are executable:
+You can either clone this repository or simply create the `git-worktree-init.sh` and `git-worktree-add.sh` files on your local machine and copy the contents of the scripts directly from GitHub.
 
-```bash
-chmod +x git-worktree-init.sh git-worktree-add.sh
-```
+Once you have the files, ensure they are executable:
+
+\`\`\`bash
+chmod +x init.sh add.sh
+\`\`\`
+
+### 💡 Pro Tip: Global Aliases (Recommended)
+
+To use these scripts from anywhere on your system, it is highly recommended to create aliases in your shell profile (e.g., `~/.zshrc` or `~/.bashrc`). 
+
+Add the following lines to your configuration file, making sure to replace the path with the actual location of the scripts:
+
+\`\`\`bash
+# Git Worktree Starter Aliases
+alias gwti="source ~/path/to/git-worktree-starter/init.sh"
+alias gwta="source ~/path/to/git-worktree-starter/add.sh"
+\`\`\`
 
 ## 🛠️ Commands
 
@@ -20,12 +34,12 @@ Sets up a new project directory using a bare clone architecture. It hides the ad
 
 **Usage:**
 ```bash
-./init.sh <git-repo-url> [optional-directory-name]
+gwti <git-repo-url> [optional-directory-name]
 ```
 
 **Example:**
 ```bash
-./init.sh git@github.com:thestrongmid/my-project.git
+gwti git@github.com:thestrongmid/my-project.git
 ```
 
 **Targeted Structure:**
@@ -35,7 +49,7 @@ my-project/
 ├── .git                   # Pointer to .bare
 ```
 
-### 2. Add a Worktree (`add.sh`)
+### 2. Add a Worktree (`git-worktree-add.sh`)
 
 Creates a new worktree directory for a specified branch. 
 
@@ -43,12 +57,12 @@ If the branch exists on the remote, it checks it out automatically. If it's a ne
 
 **Usage:**
 ```bash
-./git-worktree-add.sh <branch-name>
+gwta <branch-name>
 ```
 
 **Example:**
 ```bash
-./git-worktree-add.sh feature/new-login
+gwta feature/new-login
 ```
 
 **Resulting Structure:**
