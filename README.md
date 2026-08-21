@@ -1,8 +1,8 @@
 # 🌳 Git Worktree Starter
 
-> Battle-tested scripts to simplify Git worktrees and manage multi-branch development without stashing or context switching.
+ Battle-tested scripts to simplify Git worktrees and manage multi-branch development without stashing or context switching.
 
-This repository provides a specialized workflow that sets up a bare Git repository alongside sibling worktree directories. This architecture keeps your root project folder clean and isolates branch dependencies.
+This repository provides a workflow scripts that sets up a bare Git repository alongside sibling worktree directories. This architecture keeps your root project folder clean and isolates branch dependencies.
 
 ## 🚀 Setup
 
@@ -10,9 +10,9 @@ You can either clone this repository or simply create the `git-worktree-init.sh`
 
 Once you have the files, ensure they are executable:
 
-\`\`\`bash
+```bash
 chmod +x init.sh add.sh
-\`\`\`
+```
 
 ### 💡 Pro Tip: Global Aliases (Recommended)
 
@@ -20,11 +20,11 @@ To use these scripts from anywhere on your system, it is highly recommended to c
 
 Add the following lines to your configuration file, making sure to replace the path with the actual location of the scripts:
 
-\`\`\`bash
+```bash
 # Git Worktree Starter Aliases
 alias gwti="source ~/path/to/git-worktree-starter/init.sh"
 alias gwta="source ~/path/to/git-worktree-starter/add.sh"
-\`\`\`
+```
 
 ## 🛠️ Commands
 
